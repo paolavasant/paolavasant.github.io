@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ProcyTec</title>
+    <title>Paola Vasant | ProcyTec</title>
     <link rel="stylesheet" href="style-2.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro:ital@0;1&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
 
     <link rel="icon" type="image/svg+xml" href="/favicon2.svg">
     <link rel="apple-touch-icon" href="/favicon2.png">
@@ -14,241 +18,133 @@
 
 <body>
 <!------------- NAVBAR ------------>
-    <nav>
-        <ul class="sidebar">
-            <li onclick=hideSidebar()><a href=#><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#E5FFBC"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
-            <li><a href="index.html">Portfolio</a></li>
-            <li><a href="about.html">About me</a></li>
-            <li><a href="index.html">cv</a></li>
-        </ul>
-        <ul>
-            <li><a href="index.html" class="Logo">Paola Vasant</a></li>
-            <li class="hideOnMobile"><a href="index.html">Portfolio</a></li>
-            <li class="hideOnMobile"><a href="about.html">About me</a></li>
-            <li class="hideOnMobile"><a href="/CV_Paola_Vazquez_Diseñador_UX_UI.pdf" target="_blank">Curriculum</a></li>
-            <li class="menu-btn" onclick=showSidebar()><a href=#><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#E5FFBC"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
-        </ul>
-    </nav>
+    <header class="site-header glass-card">
+      <a href="index2.html" class="brand">Paola Vasant</a>
+      <nav class="nav">
+        <a href="index2.html#work">Portfolio</a>
+        <a href="index2.html#about">About me</a>
+      </nav>
+    </header>
 
 <!------------- HERO ------------>
-        <section class="project-hero">
-            <img src="/home/procytec.jpg" alt="Proyecto" class="hero-bg">
-            <div class="hero-overlay"></div>
-                <div class="hero-content">
-                    <h1>ProcyTec Website</h1>
-                <div class="project-tags">
-                    <span class="project-tag">UX/UI Design</span>
-                    <span class="project-tag">Web Design</span>
-                </div>
-                <div>
-                    <h3> Diseño y planeación del sitio web del Departamento<br> de Procesos y Técnicas de Realización </h3>
-                </div>
-            </div>
-        </section>
-<!------------- INTRO PROYECTO ------------>
-        <article class="intro-project">
-            <section>
-                 <div>
-                    <h5>Duración:</h5> <p>6 meses</p>
-                </div>
-                <div>
-                    <h5>Mi Rol:</h5> <p>UX/UI Designer / UX Researcher / UI Designer</p>
-                </div>
-            </section>
-            <section class="text">
-                <h5>Contexto:</h5>
-                <p>El Departamento de Procesos y Técnicas de Realización (ProcyTec) es uno de los cuatro espacios de trabajo donde se concentra parte del personal de docencia de la División de Ciencias y Artes para el Diseño de la Universidad Autónoma Metropolitana, Unidad Azcapotzalco.</p>
-                <p>En este espacio conviven docentes de las licenciaturas de Arquitectura, Diseño Gráfico y Diseño Industrial, así como un amplio personal administrativo y ayudantes. Durante la gestión de la Jefatura de la Dra. Alatriste, se busca renovar la identidad visual del Departamento, siendo uno de los objetivos el rediseño del sitio web. </p>
-            </section>
-                <section class="columns">
-                    <div class="text-block">
-                        <h5>Desafíos</h5>
-                        <ul>
-                            <li>Transmitir elegancia y modernidad sin realizar cambios drásticos en la identidad existente.</li>
-                            <li>???</li>
-                        </ul>
-                    </div>
-                <div class="text-block">
-                        <h5>Metas</h5>
-                        <ul>
-                            <li>Reforzar la identidad del Departamento.</li>
-                            <li>Construir un repositorio de publicaciones editoriales.</li>
-                            <li>Implementar acervo de material para profesores temporales</li>
-                        </ul>
-                    </div>
-                </section>
-            </article>    
+    <section class="project-hero">
+        <img src="/home/procytec.jpg" alt="Proyecto" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>ProcyTec Website</h1>
+            <h3> Diseño y planeación del sitio web del Departamento<br> de Procesos y Técnicas de Realización </h3>
+        </div>
+    </section>
 
-<!------------- EL PROYECTO ------------>
-        <article class="coffee">
-            <section>
-                <h2>Empatía y Definición</h2>
-                <h5>User Persona</h5>
-                <div class="text-block">
-                    <p></p>
-                </div>
-            </section>
-            <section class="galeria-wrapper">
-                <div class="swiper galeriaSwiper slider-23 cols-2">
-                    
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-user-persona-1.jpg" alt="User Persona 1">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-user-persona-2.jpg" alt="User Persona 2">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-user-persona-3.jpg" alt="User Persona 3">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-user-persona-4.jpg" alt="User Persona 4">
-                        </div>
-                    </div>
-
-                    <div class="swiper-pagination"></div>
-                </div>
-            </section>
-        </article>
-
+<!------------- PROYECTO ------------>
+    <section class="section-shell">
         <article>
-            
+            <div><h4>Cliente:</h4> <p>Universidad Autónoma Metropolitana</p></div>
+            <div><h4>Año:</h4> <p>2026</p></div>
         </article>
-
-        <article class="coffee">
-            <section>
-                <h5>Problem Statements</h5>
-            </section>
-            <section class="galeria-wrapper">
-                <div class="swiper galeriaSwiper slider-23 cols-2">
-                    
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-problem-1.jpg" alt="Problem Statement 1">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-problem-2.jpg" alt="Problem Statement 2">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-problem-3.jpg" alt="Problem Statement 3">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="Procytec/Procytec-problem-4.jpg" alt="Problem Statement 4">
-                        </div>
-                    </div>
-
-                    <div class="swiper-pagination"></div>
-                </div>
-            </section>
-        </article>
-
-
         <article>
-            <section>
-                <h2>Ideación y Estructura</h2>
-                <h5>Arquitectura de Información</h5>
-                <div class="text-block">
-                    <p>Desarrollé el sitemap para definir y jerarquizar la estructura de contenidos. A través de este proceso organicé las secciones y subsecciones principales, estableciendo relaciones claras entre las páginas para facilitar una navegación intuitiva. Este mapa del sitio me permitió visualizar los posibles recorridos del usuario dentro de la plataforma y sentar las bases para el desarrollo de wireframes y prototipos.</p>
+            <h3>La Historia</h3>
+            <h4>Contexto</h4>
+            <p>El Departamento de Procesos y Técnicas de Realización (Procytec) es uno de los espacios de trabajo de la División de Ciencias y Artes para el Diseño en la UAM Azcapotzalco, donde conviven docentes de Arquitectura, Diseño Gráfico y Diseño Industrial junto con personal administrativo y ayudantes. Bajo la gestión de la Jefatura, se impulsó la renovación de su presencia digital mediante el rediseño integral de su sitio web para reflejar su identidad interdisciplinaria.</p>
+        </article>
+        <article>
+            <h4>El desafío</h4>
+            <p>Actualizar la plataforma para transmitir modernidad y orden institucional sin romper con la identidad existente, resolviendo problemas críticos de navegación y la dispersión de recursos académicos.</p>
+            <h4>La solución</h4>
+            <p>Se diseñó un sitio web adaptativo (responsive) estructurado para reforzar la identidad del departamento, integrar un repositorio accesible de publicaciones editoriales y habilitar un acervo especializado de materiales de apoyo para el profesorado.</p>
+        </article>
+        <article>
+            <h3>UX Research</h3>
+            <h4>Empatizar</h4>
+            <p>Se analizaron las necesidades de la comunidad académica mediante la definición de perfiles de usuario y puntos de dolor centrados en la dificultad para encontrar información y la falta de actualización del sitio anterior.</p>
+            <section class="section-image">
+                <p class="caption">User Persona</p>
+                <div class="grid-gallery-2">
+                    <div class="img-box"><img src="Procytec/Procytec-user-persona-1.jpg" alt="User Persona 1"></div>
+                    <div class="img-box"><img src="Procytec/Procytec-user-persona-2.jpg" alt="User Persona 2"></div>
+                    <div class="img-box"><img src="Procytec/Procytec-user-persona-3.jpg" alt="User Persona 3"></div>
+                    <div class="img-box"><img src="Procytec/Procytec-user-persona-4.jpg" alt="User Persona 4"></div>
                 </div>
             </section>
             <section class="section-image">
-                <div class="img-box">
-                    <img src="/Procytec/AI-PTR.jpg" alt="">
+                <p class="caption">Problem Statements</p>
+                <div class="grid-gallery-2">
+                    <div class="img-box"><img src="Procytec/Procytec-problem-1.jpg" alt="Problem Statement 1"></div>
+                    <div class="img-box"><img src="Procytec/Procytec-problem-2.jpg" alt="Problem Statement 2"></div>
+                    <div class="img-box"><img src="Procytec/Procytec-problem-3.jpg" alt="Problem Statement 3"></div>
+                    <div class="img-box"><img src="Procytec/Procytec-problem-4.jpg" alt="Problem Statement 4"></div>
                 </div>
             </section>
         </article>
-        
-        <article class="coffee">
-            <section class="section-block">
-                <h5>Lo-fi Wireframes</h5>
-            </section>
-            <section class="galeria-wrapper">
-                <div class="swiper galeriaSwiper slider-23 cols-2">
-                    
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <img src="procytec/low-fi 1.jpeg" alt="Low-fi wireframes 1">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="procytec/low-fi 2.jpeg" alt="Low-fi wireframes 2">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="procytec/low-fi 3.jpeg" alt="Low-fi wireframes 3">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="procytec/low-fi 4.jpeg" alt="Low-fi wireframes 4">
-                        </div>
-                        <div class="swiper-slide">
-                            <img src="procytec/low-fi 5.jpeg" alt="Low-fi wireframes 5">
-                        </div>
-                    </div>
-
-                    <div class="swiper-pagination"></div>
-                </div>
-            </section>
-        </article>
-
         <article>
-            <section>
-                <h5>Mid-fi screen flow</h5>
-                <div class="text-block">
-                    <p>Una vez seleccionado las ideas a partir de los bocetos de wireframes, desarrollé las pantllas en mediana finalidad y con ellas un screen flow para visualizar los recorridos principales del usuario dentro del sitio y entender cómo se conectan las distintas pantallas entre sí. Este ejercicio me permitió mapear las posibles rutas de navegación, identificar puntos de acceso a la información y validar que la estructura planteada en la arquitectura de la información.</p>
-                </div>
-            </section>
+            <h3>Estructura</h3>
+            <p>Desarrollé el sitemap para definir y jerarquizar la estructura de contenidos. A través de este proceso organicé las secciones y subsecciones principales, estableciendo relaciones claras entre las páginas para facilitar una navegación intuitiva. Este mapa del sitio me permitió visualizar los posibles recorridos del usuario dentro de la plataforma y sentar las bases para el desarrollo de wireframes y prototipos.</p>
             <section class="section-image">
-                <div class="img-box">
-                    <img src="/Procytec/screen-flow.png" alt="">
+                <p class="caption">Sitemap</p>
+                <div class="img-box"><img src="/Procytec/AI-PTR.jpg" alt=""></div>
+            </section>
+        </article> 
+        <article>
+            <h3>UX Design</h3>
+            <h4>Bocetaje análogo</h4>
+            <p>Realicé bocetos rápidos en papel para explorar las distribuciones iniciales de pantalla y definir la jerarquía visual de los elementos principales.</p>
+            <section class="section-image">
+                <p class="caption">Lo-fi Wireframes</p>
+                <div class="grid-gallery">
+                    <div class="img-box"><img src="procytec/low-fi 1.jpeg" alt="Low-fi wireframes 1"></div>
+                    <div class="img-box"><img src="procytec/low-fi 2.jpeg" alt="Low-fi wireframes 2"></div>
+                    <div class="img-box"><img src="procytec/low-fi 3.jpeg" alt="Low-fi wireframes 3"></div>
+                    <div class="img-box"><img src="procytec/low-fi 4.jpeg" alt="Low-fi wireframes 4"></div>
+                    <div class="img-box"><img src="procytec/low-fi 5.jpeg" alt="Low-fi wireframes 5"></div>
                 </div>
             </section>
         </article>
-
-
-        <article class="coffee">
-            <section>
-                <h2>Validación</h2>
-                <h5>Pruebas de Usabilidad</h5>
-                <div class="text-block">
-                    <p>Este proyecto está en desarrollo. Para más información, ponte en contacto conmigo</p>
-                </div>
+        <article>
+            <h4>Flujo de pantalla</h4>
+            <p>Se estructuró el esqueleto digital de las pantallas principales junto con los flujos de navegación antes de avanzar hacia la interfaz visual definitiva.</p>
+            <section class="section-image">
+                <p class="caption">Screen Flow</p>
+                <div class="img-box"><img src="/Procytec/screen-flow.png" alt=""></div>
             </section>
         </article>
+        <article>
+            <h3>Validación</h3>
+            <h4>Pruebas de Usabilidad</h4>
+            <p>Se llevaron a cabo pruebas de usabilidad y revisión de conceptos con partes interesadas para ajustar la disposición de los menús, mejorar la consulta de publicaciones y optimizar la experiencia de usuario general.</p>
+        </article>
+    </section>
+<!-- FOOTER -->
+    <footer>
+      <section class="footer-bk">
+        <div class="footer-inner">
+          <div class="footer-heading">
+            <span><i> Diseñemos experiencias</i></span>
+            <strong>increíbles juntos</strong>
+          </div>
+
+          <div class="footer-meta">
+            <div class="mail">
+              <p class="micro-label">Email</p>
+              <a href="mailto:paolavasant.g@gmail.com">paolavasant.g@gmail.com</a>
+            </div>
+            <div>
+              <p class="micro-label">Social</p>
+              <div class="socials">
+                <a href="https://www.linkedin.com/in/paola-vasant/" aria-label="LinkedIn" target="_blank">in</a>
+                <a href="#" aria-label="Behance" target="_blank">Be</a>
+            </div>
+            </div>
+          </div>
+
+          <div class="footer-line">
+            <span>© 2026 Paola Vasant</span>
+            <span>Mexico City, MX | Open to work</span>
+          </div>
+        </div>
+      </section>  
+    </footer>
         
 
-
-
-
-<!------------- BOTONES NAVEGACION ------------->
-        <section class="project-navigation">
-            <a href="atd.html" class="btn projnav prev"> &#8249; Anterior </a>
-            <a href="/Congreso.html" class="btn projnav next"> Siguiente &#8250;</a>
-        </section>
-
-<!------------- FOOTER ------------->
-        <footer class="footer">
-            <div class="footer-copy">
-                © 2026. All rights reserved
-            </div>
-            <div class="footer-icons">
-                <a href="mailto:paolavasant.g@gmail.com">
-                    <img src="mail.svg">
-                    <span class="social-user">
-                        paolavant.g@gmail.com
-                    </span>
-                </a>
-                <a href="https://www.behance.net/paolavasant" target="_blank">
-                    <img src="Behance.svg">
-                    <span class="social-user">
-                        /paolavasant
-                    </span>
-                </a>
-                <a href="https://www.linkedin.com/in/paola-vasant/" target="_blank">
-                    <img src="Linkedin.svg">
-                    <span class="social-user">
-                        /paolavasant
-                    </span>
-                </a>
-            </div>
-        </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="script.js"></script>

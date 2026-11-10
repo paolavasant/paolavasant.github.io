@@ -3,8 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Posterfolio</title>
+    <title>Paola Vasant | Posterfolio</title>
     <link rel="stylesheet" href="style-2.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro:ital@0;1&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
     
     <link rel="icon" type="image/svg+xml" href="/favicon2.svg">
     <link rel="apple-touch-icon" href="/favicon2.png">
@@ -12,108 +16,93 @@
 </head>
 
 <body>
-<!------------- NAVBAR ------------->
-    <nav>
-        <ul class="sidebar">
-            <li onclick=hideSidebar()><a href=#><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#E5FFBC"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
-            <li><a href="index.html">Portfolio</a></li>
-            <li><a href="about.html">About me</a></li>
-            <li><a href="index.html">cv</a></li>
-        </ul>
-        <ul>
-            <li><a href="index.html" class="Logo">Paola Vasant</a></li>
-            <li class="hideOnMobile"><a href="index.html">Portfolio</a></li>
-            <li class="hideOnMobile"><a href="about.html">About me</a></li>
-            <li class="hideOnMobile"><a href="/CV_Paola_Vazquez_Diseñador_UX_UI.pdf" target="_blank">Curriculum</a></li>
-            <li class="menu-btn" onclick=showSidebar()><a href=#><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#E5FFBC"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
-        </ul>
-    </nav>
+<!------------- NAVBAR ------------>
+    <header class="site-header glass-card">
+      <a href="index2.html" class="brand">Paola Vasant</a>
+      <nav class="nav">
+        <a href="index2.html#work">Portfolio</a>
+        <a href="index2.html#about">About me</a>
+      </nav>
+    </header>
 
 <!------------- HERO ------------->
     <section class="project-hero">
-            <img src="/home/posterfolio.jpg" alt="Proyecto" class="hero-bg">
-            <div class="hero-overlay"></div>
-                <div class="hero-content">
-                    <h1>Posterfolio</h1>
-                <div class="project-tags">
-                    <span class="project-tag">Visual Design</span>
+        <img src="/home/posterfolio.jpg" alt="Proyecto" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content section-shell">
+            <h1>Posterfolio</h1>
+            <h3> Colección de pósters desarrollados entre 2022 y 2026 </h3>
+        </div>
+    </section>
+
+<!------------- PROYECTO ------------->
+    <section class="section-shell">
+        <article>
+            <div><h4>Cliente:</h4> <p>Universidad Autónoma Metropolitana</p></div>
+            <div><h4>Año:</h4> <p>2022 - 2026</p></div>
+        </article>
+        <article>
+            <h3>La Historia</h3>
+            <p>Posterfolio es una colección curada de carteles desarrollados a través de diversas técnicas de diseño gráfico, que van desde la ilustración digital y la manipulación fotográfica hasta la composición tipográfica y la experimentación con inteligencia artificial generativa.</p>
+        </article>
+        <article>
+            <h3>El Enfoque y Proceso</h3>
+            <p>Cada pieza responde a objetivos comunicativos de proyectos y eventos específicos, explorando múltiples enfoques estéticos y narrativos. El proceso abarca desde la investigación y conceptualización hasta la definición de sistemas visuales y producción final, evidenciando versatilidad técnica y rigor estético adaptado a distintas audiencias.</p>
+        </article>
+        <article>
+            <section class="section-image">   
+                <div class="grid-gallery">
+                    <div class="img-box"><img src="/Posterfolio/locker_web.jpg" alt="Trueque CyAD"></div>
+                    <div class="img-box"><img src="/Posterfolio/ame.jpg" alt="Congreso de envase"></div>
+                    <div class="img-box"><img src="/Posterfolio/veladas astro-junio2.jpg" alt="Veladas azul"></div>
+                    <div class="img-box"><img src="/Posterfolio/frases-10.jpg" alt="Tenía que ser mujer"></div>
+                    <div class="img-box"><img src="/Posterfolio/sinergya.jpg" alt="SinergyA"></div>
+                    <div class="img-box"><img src="/Posterfolio/saint-gobain 2025.jpg" alt="Saint-Gobain"></div>
+                    <div class="img-box"><img src="/Posterfolio/veladas astro-junio21.jpg" alt="Veladas rosa"></div>
+                    <div class="img-box"><img src="/Posterfolio/frases-04.jpg" alt="Estás en tus días"></div>
+                    <div class="img-box"><img src="/Posterfolio/bici o truco 2023.jpg" alt="Bici o truco"></div>
+                    <div class="img-box"><img src="/Posterfolio/Giancarlo.jpg" alt="Giancarlo"></div>
+                    <div class="img-box"><img src="/Posterfolio/UAMor.jpg" alt="UAMor"></div>
+                    <div class="img-box"><img src="/Posterfolio/frases-08.jpg" alt="Foro Alicia"></div>
+                    <div class="img-box"><img src="/Posterfolio/Alter mundus.jpg" alt="Foro Alicia"></div>
+                    <div class="img-box"><img src="/Posterfolio/Alicia.jpg" alt="Foro Alicia"></div>
+                    <div class="img-box"><img src="/Posterfolio/metamorfosis.png" alt="metamorfosis"></div>
                 </div>
-                <div>
-                    <h3> Colección de pósters desarrollados entre 2022 y 2025 </h3>
-                </div>
+            </section>
+        </article>
+    </section>
+<!-- FOOTER -->
+    <footer>
+      <section class="footer-bk">
+        <div class="footer-inner">
+          <div class="footer-heading">
+            <span><i> Diseñemos experiencias</i></span>
+            <strong>increíbles juntos</strong>
+          </div>
+
+          <div class="footer-meta">
+            <div class="mail">
+              <p class="micro-label">Email</p>
+              <a href="mailto:paolavasant.g@gmail.com">paolavasant.g@gmail.com</a>
             </div>
-        </section>
-<!------------- INTRO PROYECTO ------------->
-    <article class="intro-project">
-        <section>
             <div>
-                <h5>Duración:</h5> <p>2022-2025</p>
+              <p class="micro-label">Social</p>
+              <div class="socials">
+                <a href="https://www.linkedin.com/in/paola-vasant/" aria-label="LinkedIn" target="_blank">in</a>
+                <a href="#" aria-label="Behance" target="_blank">Be</a>
             </div>
-            <div>
-                <h5>Mi Rol:</h5> <p>Diseñadora Gráfica</p>
             </div>
-        </section>
-        <section class="text">
-            <h5>Descripción:</h5>
-            <p>Pósters elaborados mediante diversas técnicas de diseño gráfico —incluyendo ilustración digital, manipulación fotográfica y composición tipográfica. Cada pieza forma parte de proyectos y eventos con distintos objetivos comunicativos, lo que permitió explorar enfoques conceptuales, estéticos y narrativos adaptados a distintas audiencias.</p>
-            <p>La selección refleja un proceso de desarrollo creativo integral que abarca investigación, generación de conceptos, definición de sistemas visuales y producción final. Asimismo, evidencia la capacidad de adaptar estilos, metodologías y recursos gráficos en función de las necesidades de cada proyecto, manteniendo siempre criterios de claridad, coherencia y calidad técnica.</p>
-        </section>
-    </article>
+          </div>
 
-    <article>
-        <section class="section-image">   
-            <div class="grid-gallery cols-2">
-                <div class="img-box"><img src="/Posterfolio/locker_web.jpg" alt="Trueque CyAD"></div>
-                <div class="img-box"><img src="/Posterfolio/ame.jpg" alt="Congreso de envase"></div>
-                <div class="img-box"><img src="/Posterfolio/veladas astro-junio2.jpg" alt="Veladas azul"></div>
-                <div class="img-box"><img src="/Posterfolio/frases-10.jpg" alt="Tenía que ser mujer"></div>
-                <div class="img-box"><img src="/Posterfolio/sinergya.jpg" alt="SinergyA"></div>
-                <div class="img-box"><img src="/Posterfolio/saint-gobain 2025.jpg" alt="Saint-Gobain"></div>
-                <div class="img-box"><img src="/Posterfolio/veladas astro-junio21.jpg" alt="Veladas rosa"></div>
-                <div class="img-box"><img src="/Posterfolio/frases-04.jpg" alt="Estás en tus días"></div>
-                <div class="img-box"><img src="/Posterfolio/bici o truco 2023.jpg" alt="Bici o truco"></div>
-                <div class="img-box"><img src="/Posterfolio/Giancarlo.jpg" alt="Giancarlo"></div>
-                <div class="img-box"><img src="/Posterfolio/UAMor.jpg" alt="UAMor"></div>
-                <div class="img-box"><img src="/Posterfolio/frases-08.jpg" alt="Foro Alicia"></div>
-                <div class="img-box"><img src="/Posterfolio/Alter mundus.jpg" alt="Foro Alicia"></div>
-                <div class="img-box"><img src="/Posterfolio/Alicia.jpg" alt="Foro Alicia"></div>
-                <div class="img-box"><img src="/Posterfolio/metamorfosis.png" alt="metamorfosis"></div>
-            </div>
-        </section>
-    </article>
+          <div class="footer-line">
+            <span>© 2026 Paola Vasant</span>
+            <span>Mexico City, MX | Open to work</span>
+          </div>
+        </div>
+      </section>  
+    </footer>
 
-<!------------- BOTONES NAVEGACION ------------->
-    <section class="project-navigation">
-            <a href="surfeala.html" class="btn projnav prev"> &#8249; Anterior </a>
-            <a href="/UAM-A.html" class="btn projnav next"> Siguiente &#8250;</a>
-        </section>
 
-<!------------- FOOTER ------------->
-        <footer class="footer">
-            <div class="footer-copy">
-                © 2026. All rights reserved
-            </div>
-            <div class="footer-icons">
-                <a href="mailto:paolavasant.g@gmail.com">
-                    <img src="mail.svg">
-                    <span class="social-user">
-                        paolavant.g@gmail.com
-                    </span>
-                </a>
-                <a href="https://www.behance.net/paolavasant" target="_blank">
-                    <img src="Behance.svg">
-                    <span class="social-user">
-                        /paolavasant
-                    </span>
-                </a>
-                <a href="https://www.linkedin.com/in/paola-vasant/" target="_blank">
-                    <img src="Linkedin.svg">
-                    <span class="social-user">
-                        /paolavasant
-                    </span>
-                </a>
-            </div>
-        </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="script.js"></script>
